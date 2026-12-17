@@ -1,0 +1,29 @@
+===== EVENT REGISTRATION SYSTEM =====
+1. Display all events
+2. Add event
+3. Register participant
+4. Cancel registration
+5. Event report
+6. View events for a participant
+7. Exit
+Enter choice: 1
+
+EVENT LIST
+E01  Paper Presentation       24-10-2026  FN  Seminar Hall          0/60       150
+E02  Python Workshop          25-10-2026  AN  Computer Lab          0/40       100
+
+Enter choice: 3
+Event ID: E01
+Register number: 7376251CS000
+Participant name: Kavya R
+Department: IT
+Phone: 9876543210
+Registration successful! Fee: Rs.150
+
+Enter choice: 4
+Event ID: E01
+Register number: 7376251CS000
+Registration cancelled.
+
+Enter choice: 7
+Thank you for using Event Registration System.
