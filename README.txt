@@ -1,33 +1,46 @@
-EVENT REGISTRATION SYSTEM
-=========================
+# Event Registration System
 
-Files:
-- main.py: Python application
-- events.txt: Event details
-- registrations.txt: Participant registration and waitlist details
-- sample_run.txt: Example terminal output
+A Python and MySQL-based college event registration system that manages event details, participant registrations, seat availability and waitlists.
 
-How to run:
-1. Keep all files in the same folder.
-2. Open a terminal in that folder.
-3. Run: python main.py
+## Features
 
-Menu features:
-1. Display all events.
-2. Add a new event.
-3. Register a participant.
-4. Cancel a registration and promote the first waitlisted participant.
-5. View registered count, waitlist count, fees collected and registered participants.
-6. View all events for a participant.
+- Add and display events.
+- Register participants for events.
+- Prevent duplicate registrations.
+- Prevent registrations for events with the same date and time slot.
+- Automatically maintain waitlists when events are full.
+- Promote the first waitlisted participant when a registered participant cancels.
+- Generate event reports and calculate fees collected.
+- View participant-wise and event-wise registration details.
 
-Rules:
-- Date format: DD-MM-YYYY.
-- Slot must be FN or AN.
-- A participant cannot register twice for the same event.
-- A participant cannot register for two events on the same date and slot.
-- When an event is full, new participants are added to its waitlist.
-- On cancellation of a registered participant, the first waitlisted participant is promoted.
+## Technologies Used
 
-Storage:
-The program reads and writes events.txt and registrations.txt in the same folder.
-No external libraries or database are used.
+- Python 3
+- MySQL
+- MySQL Connector/Python
+- SQL
+
+## Database Structure
+
+**Database:** `event_registration_db`
+
+**Tables:**
+1. `events` – Stores event details, dates, slots, seat limits and registration fees.
+2. `registrations` – Stores participant details and registration status.
+
+## Installation
+
+1. Clone this repository.
+2. Install the required packages:
+
+   `py -m pip install -r requirements.txt`
+
+3. Create the MySQL database and tables by executing `database.sql`.
+4. Create a `.env` file with your MySQL credentials.
+5. Run the application:
+
+   `py main.py`
+
+## Project Storage
+
+All event and registration records are maintained in MySQL instead of text files.

@@ -5,3 +5,4 @@ E03|AI and ML Expo|26-10-2026|FN|Main Auditorium|80|200
 E04|Project Contest|27-10-2026|AN|Innovation Hub|30|250
 E05|Tech Quiz|28-10-2026|FN|Room 204|50|50
 E06|Cyber quiz|1-11-2026|AN|Main Auditorium|350|100
+A101|ABC HACK|25-12-2026|AN|SF 101|60|180
